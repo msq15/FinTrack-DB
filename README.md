@@ -3,10 +3,7 @@
 ![Démonstration dans le terminal](assets/demo.gif)
 
 ## Contexte du Projet
-Ce projet personnel a été réalisé pour démontrer mes compétences en **ingénierie des données** et en **conception de systèmes d'information**. Il s'agit de la modélisation et de l'exploitation relationnelle d'une plateforme de gestion de portefeuilles boursiers (type eToro / Boursorama). 
-
-Ce projet allie mon intérêt pour les marchés financiers et le Back-End / Data Engineering, s'inscrivant parfaitement dans mon projet d'intégrer un Master MIAGE.
-
+Projet d'**ingénierie des données** et de **conception de systèmes d'information** : modélisation et exploitation relationnelle d'une plateforme de gestion de portefeuilles boursiers (type eToro / Boursorama). 
 ## Technologies Utilisées
 * **SGBD** : PostgreSQL
 * **Modélisation** : DBML / dbdiagram.io
@@ -23,7 +20,7 @@ Ce projet allie mon intérêt pour les marchés financiers et le Back-End / Data
 
 ## Extraits de requêtes analytiques avancées
 
-L'objectif de cette base n'est pas seulement de stocker, mais d'analyser. Voici quelques requêtes clés tirées de mon fichier `analytics_queries.sql`.
+L'objectif de cette base n'est pas seulement de stocker, mais d'analyser. Voici quelques requêtes clés tirées du fichier `analytics_queries.sql`.
 
 ### 1. Valorisation en temps réel des portefeuilles (CTE & Agrégation conditionnelle)
 Cette requête calcule la position nette de chaque utilisateur (Achats - Ventes) et la croise avec le dernier cours de clôture connu pour donner la valeur totale de son portefeuille.
